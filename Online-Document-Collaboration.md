@@ -24,10 +24,10 @@ The goal was to make it a collaborative process that would not burn out the part
 ### Tools
 We found collaborating in a Google Document to be extremely effective. To keep everything organized different features were utilized:
 * Any content added outside of the meetings needs to be done in the ‘Suggesting’ Mode.  Only after the content was reviewed and accepted at a meeting could it be accepted into the document
-
+![](https://github.com/JETAA/online-collaboration/blob/main/images/google-docs-suggesting.png)
 * After each meeting, tag the version of the document so it’s easier to go through the history of the document to see where certain things got added. 
 **File -> Version History -> See Version History**
-
+![](https://github.com/JETAA/online-collaboration/blob/main/images/google-docs-history.png)
 * Adding comments to sections can be a good way to get feedback outside of meetings
 
 ### Collaboration
